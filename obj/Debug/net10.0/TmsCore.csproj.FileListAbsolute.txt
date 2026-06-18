@@ -1,0 +1,14 @@
+C:\Users\CSUG\QIYAS\TmsCore\bin\Debug\net10.0\TmsCore.exe
+C:\Users\CSUG\QIYAS\TmsCore\bin\Debug\net10.0\TmsCore.deps.json
+C:\Users\CSUG\QIYAS\TmsCore\bin\Debug\net10.0\TmsCore.runtimeconfig.json
+C:\Users\CSUG\QIYAS\TmsCore\bin\Debug\net10.0\TmsCore.dll
+C:\Users\CSUG\QIYAS\TmsCore\bin\Debug\net10.0\TmsCore.pdb
+C:\Users\CSUG\QIYAS\TmsCore\obj\Debug\net10.0\TmsCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CSUG\QIYAS\TmsCore\obj\Debug\net10.0\TmsCore.AssemblyInfoInputs.cache
+C:\Users\CSUG\QIYAS\TmsCore\obj\Debug\net10.0\TmsCore.AssemblyInfo.cs
+C:\Users\CSUG\QIYAS\TmsCore\obj\Debug\net10.0\TmsCore.csproj.CoreCompileInputs.cache
+C:\Users\CSUG\QIYAS\TmsCore\obj\Debug\net10.0\TmsCore.dll
+C:\Users\CSUG\QIYAS\TmsCore\obj\Debug\net10.0\refint\TmsCore.dll
+C:\Users\CSUG\QIYAS\TmsCore\obj\Debug\net10.0\TmsCore.pdb
+C:\Users\CSUG\QIYAS\TmsCore\obj\Debug\net10.0\TmsCore.genruntimeconfig.cache
+C:\Users\CSUG\QIYAS\TmsCore\obj\Debug\net10.0\ref\TmsCore.dll
